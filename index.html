@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: transparent;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .contact-card {
+      border: 2px solid #00ff00;
+      border-radius: 20px;
+      box-shadow: 0 0 20px #00ff00;
+      padding: 2rem;
+      width: 90%;
+      max-width: 620px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #00ff00;
+      text-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00;
+      margin-bottom: 1.5rem;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    input, textarea {
+      width: 100%;
+      max-width: 320px;
+      padding: 0.75rem;
+      margin-bottom: 1rem;
+      border: 1px solid #00ff00;
+      border-radius: 10px;
+      background: transparent;
+      color: #00ff00;
+      font-size: 1rem;
+      outline: none;
+      box-shadow: 0 0 10px rgba(0,255,0,0.4);
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: rgba(0,255,0,0.6);
+      text-align: center;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #00ff00;
+      box-shadow: 0 0 15px #00ff00;
+    }
+
+    button {
+      width: 100%;
+      max-width: 320px;
+      padding: 0.75rem;
+      background: #00ff00;
+      color: white;
+      font-size: 1rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      text-shadow: 0 0 5px black;
+      box-shadow: 0 0 20px #00ff00;
+    }
+
+    button:hover {
+      background: black;
+      color: #00ff00;
+      box-shadow: 0 0 25px #00ff00, 0 0 40px #00ff00;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="contact-card">
+    <h1>Contact Us at CONTACT@DISNOVATION.ORG</h1>
+    <form action="mailto:juliaha98@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+</body>
+</html>
